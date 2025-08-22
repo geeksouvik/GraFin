@@ -1,0 +1,25 @@
+data:
+  assets:
+    start_date: '2018-01-01'
+    test_end: '2023-12-31'
+    train_end: '2021-06-30'
+    universe: MVP_10
+    validation_end: '2022-12-31'
+evaluation:
+  target_sharpe_improvement: 1.5
+generators:
+  num_samples: 50
+  random_seed: 42
+  type: AR1
+graph:
+  baselines:
+  - identity
+  - correlation
+  cv_folds: 5
+  lasso_regularization: 0.0001
+  method: lasso
+  ridge_regularization: 0.001
+project:
+  description: MVP implementation with 10 assets
+  name: GraFiN-Gen-MVP
+  version: 0.1.0

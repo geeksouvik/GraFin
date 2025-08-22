@@ -1,0 +1,17 @@
+mvp_universe:
+  XLF:
+  - JPM
+  - BAC
+  XLI:
+  - BA
+  - CAT
+  XLK:
+  - AAPL
+  - MSFT
+  XLU:
+  - AEP
+  - SO
+  XLV:
+  - JNJ
+  - PFE
+total_assets: 10
