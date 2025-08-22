@@ -1,0 +1,25 @@
+# Byte-compiled
+__pycache__/
+*.py[cod]
+
+# Envs
+.venv/
+venv/
+
+# Data outputs
+data/processed/*.csv
+models/*.pkl
+results/*.csv
+results/*.png
+weight_results/*.csv
+evaluation_results/*.pkl
+evaluation_results/*.csv
+logs/*.log
+
+# Local selection file
+configs/selected_tickers.txt
+
+# OS/Editor
+.DS_Store
+*.swp
+
